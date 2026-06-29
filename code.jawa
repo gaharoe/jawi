@@ -1,0 +1,4 @@
+cetakno 'halo dunya'
+kanggo i soko 1..4 terus
+    cetakno '-' + i
+mbari

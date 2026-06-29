@@ -1,0 +1,49 @@
+{
+  "name": "@jawi/jawi",
+  "version": "2.3.0",
+  "description": "Jawascript is a programming language for someone who did'nt understand English very much.",
+  "homepage": "https://github.com/gaharoe/jawi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaharoe/jawi.git"
+  },
+  "bin": {
+    "jawi": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "jawascript",
+    "jawa",
+    "jawir-script",
+    "programming-language",
+    "javanese",
+    "language",
+    "interpreter",
+    "javascript",
+    "js",
+    "parser",
+    "cli",
+    "indonesia",
+    "bahasa",
+    "bahasa-pemrograman",
+    "custom-language",
+    "learning",
+    "education",
+    "oop",
+    "async-await"
+  ],
+  "author": "Ilham Candra Mukti",
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}

@@ -1,0 +1,8 @@
+// example.jawa
+// Kodeku elek mas :p
+
+gawe sapa(nama) terus
+  balekno "Halo " tambah nama tambah "!"
+mbari
+
+cetakno(sapa("Joni"))

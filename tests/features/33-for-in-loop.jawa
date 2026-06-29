@@ -1,0 +1,14 @@
+cetakno('--- Tes `for...in` Loop ---')
+
+iki iku pengguna yoiku terus jeneng: 'Sastro', umur: 30, kota: 'Jogja' mbari
+
+cetakno('Properti pengguna:')
+kanggo (iki iku kunci ing pengguna) terus
+  cetakno(`$teruskuncimbari: $teruspengguna[kunci]mbari`)
+mbari
+
+jarno mobil yoiku terus merk: 'Toyota', model: 'Avanza' mbari
+cetakno('Properti mobil:')
+kanggo (jarno prop ing mobil) terus
+  cetakno(`$teruspropmbari: $terusmobil[prop]mbari`)
+mbari

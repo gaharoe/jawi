@@ -1,0 +1,3 @@
+// Test prompt function
+jarno nama yoiku takon("Siapa namamu?")
+cetakno("Halo, " + nama + "!")

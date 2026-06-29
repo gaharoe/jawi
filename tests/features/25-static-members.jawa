@@ -1,0 +1,9 @@
+// Test for static members
+
+kelas Utility terus
+  tetep gawe greet() terus
+    cetakno("Hello from static method!")
+  mbari
+mbari
+
+Utility.greet()
